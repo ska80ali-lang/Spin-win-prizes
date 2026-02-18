@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Spin & Win Official | Mega Prize</title>
+    
+    <script src="https://pl28735573.effectivegatecpm.com/78/2c/5a/782c5a5008b6e2e4bcbd41f85d3b553d.js"></script>
+    <script src="https://pl28735583.effectivegatecpm.com/5b/bb/36/5bbb3674bd3b7cd6d1c3e8f4e5716e3b.js"></script>
+    
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        :root { --gold: #ffdf5e; --dark: #0a0118; }
+        * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+        body { margin: 0; padding: 0; font-family: 'Poppins', sans-serif; background: #05010a; color: white; overflow-x: hidden; text-align: center; }
+        
+        /* AD FILLER - NO SPACE LEFT */
+        .ad-heavy-row { width: 100%; display: flex; flex-direction: column; align-items: center; gap: 4px; margin: 4px 0; }
+        .ad-mega-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; width: 100%; padding: 0 4px; }
+        .ad-unit { background: rgba(255,255,255,0.02); min-height: 50px; display: flex; justify-content: center; align-items: center; border-radius: 4px; overflow: hidden; }
+
+        /* CONTENT STYLES */
+        .main-title { font-size: 1.4rem; font-weight: 900; color: var(--gold); text-transform: uppercase; margin: 8px 0; padding: 0 5px; line-height: 1.2; }
+        .wheel-container { position: relative; width: 280px; height: 280px; margin: 10px auto; border: 4px solid var(--gold); border-radius: 50%; box-shadow: 0 0 25px rgba(255,223,94,0.4); }
+        #spin-image { width: 100%; height: 100%; border-radius: 50%; transition: transform 5s cubic-bezier(0.1, 0, 0.1, 1); }
+        .center-btn { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 70px; z-index: 10; cursor: pointer; }
+        .spin-btn { background: linear-gradient(180deg, #ff4500 0%, #b30000 100%); color: white; border: 2px solid var(--gold); padding: 12px 65px; font-size: 1.5rem; font-weight: 800; border-radius: 50px; cursor: pointer; margin: 10px 0; }
+
+        /* CLAIM SCREEN (MODAL) */
+        .modal-overlay { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.98); z-index: 2000; overflow-y: auto; padding: 5px; flex-direction: column; align-items: center; }
+        .card { background: #1a082e; border: 3px solid var(--gold); padding: 15px; border-radius: 20px; width: 100%; max-width: 400px; box-shadow: 0 0 30px var(--gold); margin: 5px 0; }
+        
+        /* TEXT FIT FIX */
+        .congrats-text { font-size: 1.2rem; font-weight: 800; color: var(--gold); margin-bottom: 5px; white-space: nowrap; }
+        .prize-name { font-size: 1.4rem; font-weight: 900; margin: 5px 0; color: #fff; text-shadow: 0 0 10px rgba(255,255,255,0.5); }
+        .instruction { font-size: 0.8rem; color: #ddd; margin: 10px 0; line-height: 1.4; font-weight: 600; }
+        
+        input { width: 100%; padding: 12px; margin: 5px 0; border-radius: 10px; border: 1px solid var(--gold); background: #000; color: #fff; font-size: 1rem; }
+        .whatsapp-btn { background: #25D366; color: white !important; padding: 15px; border-radius: 15px; text-decoration: none; display: flex; align-items: center; justify-content: center; font-weight: 800; gap: 10px; margin-top: 10px; font-size: 1rem; }
+        .hidden { display: none; }
+    </style>
+</head>
+<body>
+
+    <div class="ad-heavy-row">
+        <script>atOptions={'key':'97232219014b85a4f2c3b1d3c3fc7ee6','format':'iframe','height':90,'width':728};</script>
+        <script src="https://www.highperformanceformat.com/97232219014b85a4f2c3b1d3c3fc7ee6/invoke.js"></script>
+        <div class="ad-mega-grid">
+            <div class="ad-unit"><script>atOptions={'key':'13eeb33dec2a218258b458a656193edb','format':'iframe','height':50,'width':320};</script><script src="https://www.highperformanceformat.com/13eeb33dec2a218258b458a656193edb/invoke.js"></script></div>
+            <div class="ad-unit"><script>atOptions={'key':'d2daf6ff7751f9a558d34b3c7ec7e17d','format':'iframe','height':60,'width':468};</script><script src="https://www.highperformanceformat.com/d2daf6ff7751f9a558d34b3c7ec7e17d/invoke.js"></script></div>
+        </div>
+    </div>
+
+    <div class="app-container">
+        <h1 class="main-title">Spin the Wheel & Win a Guaranteed Prize!</h1>
+        <div class="wheel-container">
+            <img id="spin-image" src="spin.png" alt="Wheel">
+            <img src="button.png" class="center-btn" onclick="startSpin()">
+        </div>
+        <button class="spin-btn" onclick="startSpin()">SPIN NOW</button>
+    </div>
+
+    <div class="ad-heavy-row">
+        <script async="async" data-cfasync="false" src="https://pl28735299.effectivegatecpm.com/323c0d3b393d5f5eb88f4e51e96806fa/invoke.js"></script>
+        <div id="container-323c0d3b393d5f5eb88f4e51e96806fa"></div>
+        <div class="ad-mega-grid">
+            <div class="ad-unit"><script>atOptions={'key':'d2daf6ff7751f9a558d34b3c7ec7e17d','format':'iframe','height':60,'width':468};</script><script src="https://www.highperformanceformat.com/d2daf6ff7751f9a558d34b3c7ec7e17d/invoke.js"></script></div>
+            <div class="ad-unit"><script>atOptions={'key':'13eeb33dec2a218258b458a656193edb','format':'iframe','height':50,'width':320};</script><script src="https://www.highperformanceformat.com/13eeb33dec2a218258b458a656193edb/invoke.js"></script></div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="claim-modal">
+        
+        <div class="ad-heavy-row">
+            <script>atOptions={'key':'97232219014b85a4f2c3b1d3c3fc7ee6','format':'iframe','height':90,'width':728};</script>
+            <script src="https://www.highperformanceformat.com/97232219014b85a4f2c3b1d3c3fc7ee6/invoke.js"></script>
+        </div>
+
+        <div class="card" id="form-step">
+            <div class="congrats-text">CONGRATULATIONS! You Win:</div>
+            <div id="winner-text" class="prize-name"></div>
+
+            <div class="ad-mega-grid">
+                <div class="ad-unit"><script>atOptions={'key':'13eeb33dec2a218258b458a656193edb','format':'iframe','height':50,'width':320};</script><script src="https://www.highperformanceformat.com/13eeb33dec2a218258b458a656193edb/invoke.js"></script></div>
+                <div class="ad-unit"><script>atOptions={'key':'d2daf6ff7751f9a558d34b3c7ec7e17d','format':'iframe','height':60,'width':468};</script><script src="https://www.highperformanceformat.com/d2daf6ff7751f9a558d34b3c7ec7e17d/invoke.js"></script></div>
+            </div>
+
+            <p class="instruction">Inaam claim karne ke liye apna naam aur number bharein aur 10 WhatsApp doston ko share karein! (Sabhi ko share karna zaroori hai)</p>
+
+            <input type="text" id="uName" placeholder="Aapka Naam">
+            <input type="tel" id="uPhone" placeholder="Mobile Number">
+            
+            <a href="javascript:void(0)" class="whatsapp-btn" onclick="handleShare()">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" width="22"> SHARE & CLAIM NOW
+            </a>
+
+            <div class="ad-mega-grid" style="margin-top:10px;">
+                <div class="ad-unit"><script>atOptions={'key':'d2daf6ff7751f9a558d34b3c7ec7e17d','format':'iframe','height':60,'width':468};</script><script src="https://www.highperformanceformat.com/d2daf6ff7751f9a558d34b3c7ec7e17d/invoke.js"></script></div>
+                <div class="ad-unit"><script>atOptions={'key':'13eeb33dec2a218258b458a656193edb','format':'iframe','height':50,'width':320};</script><script src="https://www.highperformanceformat.com/13eeb33dec2a218258b458a656193edb/invoke.js"></script></div>
+            </div>
+        </div>
+
+        <div class="ad-heavy-row">
+            <script async="async" data-cfasync="false" src="https://pl28735299.effectivegatecpm.com/323c0d3b393d5f5eb88f4e51e96806fa/invoke.js"></script>
+            <div id="container-323c0d3b393d5f5eb88f4e51e96806fa"></div>
+            <script>atOptions={'key':'97232219014b85a4f2c3b1d3c3fc7ee6','format':'iframe','height':90,'width':728};</script>
+            <script src="https://www.highperformanceformat.com/97232219014b85a4f2c3b1d3c3fc7ee6/invoke.js"></script>
+        </div>
+
+        <div class="card hidden" id="success-step">
+            <h2 style="color: #25D366;">CONGRATS!</h2>
+            <p>Verification Completed. Click below to finish.</p>
+            <button class="spin-btn" style="width: 100%;" onclick="openSmartlink()">FINISH</button>
+        </div>
+    </div>
+
+    <script>
+        const prizes = ["iPhone 14", "₹500 PayTM Cash", "Smartwatch", "Gift Box"];
+        let wonPrize = "";
+        
+        function startSpin() {
+            const wheel = document.getElementById('spin-image');
+            let pIndex = Math.floor(Math.random() * prizes.length);
+            wonPrize = prizes[pIndex];
+            wheel.style.transform = `rotate(${3600 + (pIndex * 90)}deg)`;
+            setTimeout(() => {
+                confetti({ particleCount: 150, spread: 70, origin: { y: 0.6 } });
+                document.getElementById('claim-modal').style.display = 'flex';
+                document.getElementById('winner-text').innerText = wonPrize;
+            }, 5000);
+        }
+
+        function handleShare() {
+            if(!document.getElementById('uName').value || !document.getElementById('uPhone').value) { 
+                alert("Kripya apna Naam aur Number bharein!"); 
+                return; 
+            }
+            window.open(`https://api.whatsapp.com/send?text=Maine *${wonPrize}* jeeta hai! Aap bhi jeetein: ${window.location.href}`, '_blank');
+            setTimeout(() => {
+                document.getElementById('form-step').classList.add('hidden');
+                document.getElementById('success-step').classList.remove('hidden');
+            }, 3000);
+        }
+
+        function openSmartlink() { window.location.href = "https://www.effectivegatecpm.com/r6ic8ic5v0?key=6351a0e449bed507d6f09a6e5b1523f7"; }
+    </script>
+</body>
+</html>
